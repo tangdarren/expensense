@@ -1,0 +1,85 @@
+# =========================================
+# General
+# =========================================
+
+# IDE and editor files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# =========================================
+# Python / Flask Backend
+# =========================================
+
+# Virtual environment
+.venv/
+venv/
+virtual/
+env/
+
+# Bytecode
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+lib/
+lib64/
+# But allow frontend lib directory
+!app/frontend/lib/
+
+# Secrets and local configurations
+*.env
+.env.*
+!/.env.example
+gmail_oauth_credentials.json
+gmail_token.json
+oauth_request.py
+
+# Uploaded files (receipts, documents)
+app/backend/uploads/
+
+# Pytest
+.pytest_cache/
+.coverage
+
+# =========================================
+# Node.js / Vite Frontend
+# =========================================
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local development
+.npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+gen/
+/app/backend/expensense-8110a-firebase-adminsdk-fbsvc-e542a903fb.json
+/.chroma_store/
+/app/backend/.chroma_store/
